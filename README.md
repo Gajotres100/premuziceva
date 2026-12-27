@@ -2,28 +2,33 @@
 
 Mala planinarska igra po stvarnom pohodu Premužićevom stazom, od Zavižana prema Prpi. Četvorica prijatelja, pas Kan, žigovi, slikanje i puno neozbiljnih zadataka uz put. Hrvatski i engleski. Probna verzija za Windows.
 
-*A small hiking game based on a real walk along the Premužić Trail in Croatia. Available in Croatian and English: use the button in the top right corner of the title screen.*
+*A small hiking game based on a real walk along the Premužić Trail in Croatia. The game starts in English; use the button in the top right corner of the title screen to switch to Croatian.*
 
 **[Preuzmi najnoviju verziju / Download](../../releases/latest)**
 
 ![Naslov](naslov.jpg)
 ![Staza](staza.jpg)
 ![Noćna šuma](suma.jpg)
+![Neočekivani gosti](deve.jpg)
 
 ## Pokretanje
 
-1. Preuzmi `Premuziceva-0.2-Windows.zip` i raspakiraj cijelu mapu.
+1. Preuzmi `Premuziceva-0.3-Windows.zip` i raspakiraj cijelu mapu.
 2. Pokreni `Premuziceva.exe`. Ništa se ne instalira.
 
 Igra nije digitalno potpisana pa Windows ili antivirus može upozoriti na nepoznatog izdavača.
 
 ## Upravljanje
 
-WASD hodanje, Shift trčanje, razmak skok (dvaput za kolut, drži za klizanje), E radnja, M karta, J dnevnik, Esc izbornik. Radi i kontroler. Brzina hodanja i jačina bljeskova munja mijenjaju se u postavkama.
+WASD hodanje, Shift trčanje, razmak skok (dvaput za kolut, drži za klizanje), E radnja, M karta, J dnevnik, K likovi i skillovi, Q pivo, Esc izbornik. Radi i kontroler. Brzina hodanja i jačina bljeskova munja mijenjaju se u postavkama.
 
 ## Grafika
 
-Postavke > Grafika > Kvaliteta: pixel art za ugrađenu grafiku, crtić za većinu računala, ultra za jaču karticu. Igra koristi OpenGL 3.3.
+Postavke > Grafika > Kvaliteta: 8-bit ili pixel art za ugrađenu grafiku, crtić za većinu računala, ultra za jaču karticu. Igra koristi OpenGL 3.3.
+
+## Steam Deck
+
+Raspakiraj mapu u Desktop Modeu, u Steamu dodaj `Premuziceva.exe` kao Non-Steam Game i u svojstvima igre uključi Proton. Izgled je prilagođen ekranu 1280x800, ali na samom uređaju još nije isprobano.
 
 ## Podaci
 
