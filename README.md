@@ -10,17 +10,19 @@ Mala planinarska igra po stvarnom pohodu Premužićevom stazom, od Zavižana pre
 ![Staza](staza.jpg)
 ![Noćna šuma](suma.jpg)
 ![Neočekivani gosti](deve.jpg)
+![Stari dvorac](dvorac.jpg)
+![Čarobni svijet](carobni.jpg)
 
 ## Pokretanje
 
-1. Preuzmi `Premuziceva-0.3-Windows.zip` i raspakiraj cijelu mapu.
+1. Preuzmi `Premuziceva-0.4-Windows.zip` i raspakiraj cijelu mapu.
 2. Pokreni `Premuziceva.exe`. Ništa se ne instalira.
 
 Igra nije digitalno potpisana pa Windows ili antivirus može upozoriti na nepoznatog izdavača.
 
 ## Upravljanje
 
-WASD hodanje, Shift trčanje, razmak skok (dvaput za kolut, drži za klizanje), E radnja, M karta, J dnevnik, K likovi i skillovi, Q pivo, Esc izbornik. Radi i kontroler. Brzina hodanja i jačina bljeskova munja mijenjaju se u postavkama.
+WASD hodanje, Shift trčanje, razmak skok (dvaput za kolut, drži za klizanje), E radnja, M karta, J dnevnik, K likovi i skillovi, Q pivo, X supermoći, C mijenja lika, Esc izbornik (tu se odustaje i od svakog zadatka). Radi i kontroler. Brzina hodanja i jačina bljeskova munja mijenjaju se u postavkama.
 
 ## Grafika
 
