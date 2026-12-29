@@ -1,6 +1,6 @@
 # Premužićeva
 
-Mala planinarska igra po stvarnom pohodu Premužićevom stazom, od Zavižana prema Prpi. Četvorica prijatelja, pas Kan, žigovi, slikanje i puno neozbiljnih zadataka uz put. Hrvatski i engleski. Probna verzija za Windows.
+Mala planinarska igra po stvarnom pohodu Premužićevom stazom, od Zavižana do Prpe. Četvorica prijatelja, pas Kan, žigovi, slikanje i puno neozbiljnih zadataka uz put. Hrvatski i engleski. Probna verzija za Windows.
 
 *A small hiking game based on a real walk along the Premužić Trail in Croatia. The game starts in English; use the button in the top right corner of the title screen to switch to Croatian.*
 
@@ -8,6 +8,9 @@ Mala planinarska igra po stvarnom pohodu Premužićevom stazom, od Zavižana pre
 
 ![Naslov](naslov.jpg)
 ![Staza](staza.jpg)
+![Pogled s vrha](pogled.jpg)
+![Puteljak prema nečemu što šuška](puteljak.jpg)
+![16-bitna grafika](sesnaest.jpg)
 ![Noćna šuma](suma.jpg)
 ![Neočekivani gosti](deve.jpg)
 ![Stari dvorac](dvorac.jpg)
@@ -15,7 +18,7 @@ Mala planinarska igra po stvarnom pohodu Premužićevom stazom, od Zavižana pre
 
 ## Pokretanje
 
-1. Preuzmi `Premuziceva-0.4-Windows.zip` i raspakiraj cijelu mapu.
+1. Preuzmi `Premuziceva-0.5-Windows.zip` i raspakiraj cijelu mapu.
 2. Pokreni `Premuziceva.exe`. Ništa se ne instalira.
 
 Igra nije digitalno potpisana pa Windows ili antivirus može upozoriti na nepoznatog izdavača.
@@ -26,7 +29,7 @@ WASD hodanje, Shift trčanje, razmak skok (dvaput za kolut, drži za klizanje), 
 
 ## Grafika
 
-Postavke > Grafika > Kvaliteta: 8-bit ili pixel art za ugrađenu grafiku, crtić za većinu računala, ultra za jaču karticu. Igra koristi OpenGL 3.3.
+Postavke > Grafika > Kvaliteta: 16-bit ili pixel art za ugrađenu grafiku, crtić za većinu računala, ultra za jaču karticu. Igra koristi OpenGL 3.3.
 
 ## Steam Deck
 
