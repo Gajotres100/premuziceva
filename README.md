@@ -18,7 +18,7 @@ Mala planinarska igra po stvarnom pohodu Premužićevom stazom, od Zavižana do 
 
 ## Pokretanje
 
-1. Preuzmi `Premuziceva-0.5-Windows.zip` i raspakiraj cijelu mapu.
+1. Preuzmi `Premuziceva-0.5.1-Windows.zip` i raspakiraj cijelu mapu.
 2. Pokreni `Premuziceva.exe`. Ništa se ne instalira.
 
 Igra nije digitalno potpisana pa Windows ili antivirus može upozoriti na nepoznatog izdavača.
