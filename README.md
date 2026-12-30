@@ -1,4 +1,6 @@
-# Premužićeva
+# Just Around the Bend
+
+*Prije: Premužićeva*
 
 Mala planinarska igra po stvarnom pohodu Premužićevom stazom, od Zavižana do Prpe. Četvorica prijatelja, pas Kan, žigovi, slikanje i puno neozbiljnih zadataka uz put. Hrvatski i engleski. Probna verzija za Windows.
 
@@ -18,8 +20,10 @@ Mala planinarska igra po stvarnom pohodu Premužićevom stazom, od Zavižana do 
 
 ## Pokretanje
 
-1. Preuzmi `Premuziceva-0.5.3-Windows.zip` i raspakiraj cijelu mapu.
-2. Pokreni `Premuziceva.exe`. Ništa se ne instalira.
+1. Preuzmi `JustAroundTheBend-0.5.4-Windows.zip` i raspakiraj cijelu mapu.
+2. Pokreni `JustAroundTheBend.exe`. Ništa se ne instalira.
+
+Tko je već igrao Premužićevu: napredak ostaje, nova igra ga sama nađe.
 
 Igra nije digitalno potpisana pa Windows ili antivirus može upozoriti na nepoznatog izdavača.
 
@@ -37,7 +41,7 @@ Postavke > Grafika > Kvaliteta: 16-bit ili pixel art za ugrađenu grafiku, crti�
 
 ## Steam Deck
 
-Raspakiraj mapu u Desktop Modeu, u Steamu dodaj `Premuziceva.exe` kao Non-Steam Game i u svojstvima igre uključi Proton. Izgled je prilagođen ekranu 1280x800, ali na samom uređaju još nije isprobano.
+Raspakiraj mapu u Desktop Modeu, u Steamu dodaj `JustAroundTheBend.exe` kao Non-Steam Game i u svojstvima igre uključi Proton. Izgled je prilagođen ekranu 1280x800, ali na samom uređaju još nije isprobano.
 
 ## Podaci
 
