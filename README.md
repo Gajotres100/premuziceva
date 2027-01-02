@@ -27,10 +27,6 @@ Tko je već igrao Premužićevu: napredak ostaje, nova igra ga sama nađe.
 
 Igra nije digitalno potpisana pa Windows ili antivirus može upozoriti na nepoznatog izdavača.
 
-## Knjiga
-
-*Just Around the Bend: Još malo, iza idućeg je zavoja* (Nikola Gaić) humoristična je priča o istom pohodu, na hrvatskom. Besplatno, uz [najnoviju verziju igre](../../releases/latest): PDF za računalo i mobitel, EPUB za e-čitač. © 2026 Nikola Gaić. Sva prava pridržana.
-
 ## Upravljanje
 
 WASD hodanje, Shift trčanje, razmak skok (dvaput za kolut, drži za klizanje), E radnja, M karta, J dnevnik, K likovi i skillovi, Q pivo, X supermoći, C mijenja lika, Esc izbornik (tu se odustaje i od svakog zadatka). Radi i kontroler. Brzina hodanja i jačina bljeskova munja mijenjaju se u postavkama.
